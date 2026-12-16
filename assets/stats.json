@@ -1,16 +1,16 @@
 {
   "repos": 53,
   "stars": 72,
-  "prs": 146,
+  "prs": 126,
   "issues": 20,
   "langs": [
     {
       "name": "PHP",
-      "pct": 47.9
+      "pct": 47.7
     },
     {
       "name": "JavaScript",
-      "pct": 37.3
+      "pct": 37.6
     },
     {
       "name": "CSS",
