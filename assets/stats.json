@@ -1,32 +1,32 @@
 {
   "repos": 54,
-  "stars": 72,
-  "prs": 133,
+  "stars": 73,
+  "prs": 134,
   "issues": 20,
   "langs": [
     {
       "name": "PHP",
-      "pct": 46.3
+      "pct": 43.5
     },
     {
       "name": "JavaScript",
-      "pct": 39.3
+      "pct": 40.3
     },
     {
       "name": "CSS",
-      "pct": 9.2
-    },
-    {
-      "name": "Shell",
-      "pct": 1.9
+      "pct": 10.1
     },
     {
       "name": "HTML",
-      "pct": 1.8
+      "pct": 2.2
     },
     {
       "name": "Python",
-      "pct": 1.3
+      "pct": 2
+    },
+    {
+      "name": "Shell",
+      "pct": 1.8
     }
   ]
 }
